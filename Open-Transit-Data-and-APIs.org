@@ -22,7 +22,7 @@ WMATA has shared a [[https://docs.google.com/spreadsheet/ccc?key=0AvrkbWHnoksNdH
 |RIBS 	|Reston,VA 	|bus 	|none 	|none|
 |Ride On 	|Montgomery County, MD 	|bus 	|[[http://kb.g-and-o.com/wiki/index.php/Live_Transit_API][GTFS-realtime]] 	|[[http://www.gtfs-data-exchange.com/agency/montgomery-county-md-ride-on/][only through GTFSDX]]|
 |The Bus 	|Prince George's County, MD 	|bus 	|[NextBus] (pgc) 	|WMATA Regional GTFS|
-|University of Maryland DOTS (Shuttle UM) |College Park, MD|bus|[NextBus]|WMATA Regional GTFS|
+|University of Maryland DOTS (Shuttle UM) |College Park, MD|bus|[NextBus] (umd)|WMATA Regional GTFS|
 |VRE 	|Virginia 	|rail (commuter) 	|[[http://www.vre.org/programs/developer.html][GTFS-realtime]] 	|[[http://www.vre.org/programs/developer.html][yes]]|
 |GMU Shuttle|Fairfax, VA|bus|[NextBus](gmu)||
 
