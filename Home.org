@@ -9,7 +9,7 @@ Welcome to the Greater-Washington-Transit-Developers wiki! This is intended to b
 *The Mobility Labs' OneBusAway Instance: [[http://oba.mobilitylab.org]]*
  - [[http://onebusaway.org/][OneBusAway project home page]]
  - API Details:
-  - Developer Documentation: [[http://developer.onebusaway.org/modules/onebusaway-application-modules/current/api/where/index.html]]
+  - [[http://developer.onebusaway.org/modules/onebusaway-application-modules/current/api/where/index.html][Developer documentation from main OneBusAway site]]
   - MobilityLab API Endpoint: =http://oba.mobilitylab.org/api/where/=
   - API Key: =TEST=
   - Example API request: =http://oba.mobilitylab.org/api/where/agencies-with-coverage.json?key=TEST=
