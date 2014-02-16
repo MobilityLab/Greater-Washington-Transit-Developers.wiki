@@ -1,8 +1,15 @@
 Welcome to the Greater-Washington-Transit-Developers wiki! This is intended to be a collection of resources for transit app developers. 
 
-[[https://github.com/MobilityLab/Greater-Washington-Transit-Developers/wiki/Open-Transit-Data-and-APIs][List of Open Transit Data and APIs]]
+- [[https://github.com/MobilityLab/Greater-Washington-Transit-Developers/wiki/Open-Transit-Data-and-APIs][List of Open Transit Data and APIs in the metro area]]
 
-[[https://docs.google.com/document/d/1arvEhdIygTwEZUCPackNj_DPQptGYMmBIlzp2gQtCqQ/edit][WMATA/Metro API and GTFS issues]]
+- [[https://docs.google.com/document/d/1arvEhdIygTwEZUCPackNj_DPQptGYMmBIlzp2gQtCqQ/edit][WMATA/Metro API and GTFS issues]]
 
-[[https://docs.google.com/document/d/17rA87QHkKFSdnRswwGUx8Yho0rXl4MoBftdGqnzJ0_8/edit][Other agency API and GTFS issues]]
+- [[https://docs.google.com/document/d/17rA87QHkKFSdnRswwGUx8Yho0rXl4MoBftdGqnzJ0_8/edit][Other agency API and GTFS issues]]
 
+*The Mobility Labs' OneBusAway Instance: [[http://oba.mobilitylab.org]]*
+ - [[http://onebusaway.org/][OneBusAway project home page]]
+ - API Details:
+  - Developer Documentation: [http://developer.onebusaway.org/modules/onebusaway-application-modules/current/api/where/index.html
+  - MobilityLab API Endpoint: =http://oba.mobilitylab.org/api/where/=
+  - API Key: =TEST=
+  - Example API request: =http://oba.mobilitylab.org/api/where/agencies-with-coverage.json?key=TEST=
