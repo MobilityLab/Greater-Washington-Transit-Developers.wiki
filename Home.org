@@ -6,7 +6,7 @@ Welcome to the Greater-Washington-Transit-Developers wiki! This is intended to b
 
 - [[https://docs.google.com/document/d/17rA87QHkKFSdnRswwGUx8Yho0rXl4MoBftdGqnzJ0_8/edit][Other agency API and GTFS issues]]
 
-*The Mobility Labs' OneBusAway Instance: [[http://oba.mobilitylab.org]]*
+*The Mobility Lab's OneBusAway Instance: [[http://oba.mobilitylab.org]]*
  - [[http://onebusaway.org/][OneBusAway project home page]]
  - API Details:
   - [[http://developer.onebusaway.org/modules/onebusaway-application-modules/current/api/where/index.html][Developer documentation from main OneBusAway site]]
