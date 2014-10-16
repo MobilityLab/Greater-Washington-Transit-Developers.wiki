@@ -9,7 +9,7 @@ WMATA has shared a [[https://docs.google.com/spreadsheet/ccc?key=0AvrkbWHnoksNdH
 |ART 	|Arlington County, VA 	|bus 	|[[http://realtime.commuterpage.com/][Connexionz]] and [[http://www.connexionz.co.nz/public_realtime_data_-_arlington][GTFS-realtime]]| [[http://www.arlingtontransit.com/pages/rider-tools/][yes]], and [[http://www.arlingtontransit.com/tasks/sites/ART/assets/GTFS/google_transit.zip][direct download]]|
 |Central Maryland Regional Transit/Connect-a-Ride|Howard and Anne Arundel Counties, MD|bus|NextBus (howard, API not turned on)|WMATA Regional GTFS|
 |Fairfax CUE|City of Fairfax, VA|bus|[NextBus] (fairfax)|WMATA Regional GTFS|
-|DASH 	|Alexandria, VA 	|bus 	|no 	|GTFS available via email, doesn't include shapes (also in WMATA Regional GTFS)|
+|DASH 	|Alexandria, VA 	|bus 	|no 	|[[http://www.gtfs-data-exchange.com/agency/alexandria-transit-company-dash/][yes via FOIA]]|
 |DC Circulator|Washington, DC|bus|[NextBus] (dc-circulator)|GTFS in WMATA feed|
 |Fairfax Connector (includes Reston LINK)|Fairfax County, VA|bus|no|[[http://www.fairfaxcounty.gov/connector/data/][yes]]|
 |Frederick TransIT|Frederick County, MD|bus|no|[[http://www.gtfs-data-exchange.com/agency/transit-services-of-frederick-county/][through GTFSDX]] or in WMATA Regional GTFS|
