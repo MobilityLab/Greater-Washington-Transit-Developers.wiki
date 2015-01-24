@@ -1,5 +1,7 @@
 Software developers looking to create multi-agency applications will have to use several APIs for a given region. Here is a region-based listing for greater Washington, DC, USA. This is an expanded and updated version of [[http://greatergreaterwashington.org/post/13111/which-dc-area-transit-agencies-offer-open-data/][this blog post]].
 
+It might be interesting to prepare a "report card" for this local transit data. How could these be translated into ratings?
+
 WMATA has shared a [[https://docs.google.com/spreadsheet/ccc?key=0AvrkbWHnoksNdHBNSHhqUF8wVzhBblBKTDFvVFRXR1E&usp=sharing][regional GTFS file containing several more agencies]] but it is not yet maintained for public release. 
 
 |Agency|Primary jurisdiction|mode|Realtime API|GTFS|
